@@ -3,4 +3,4 @@
 # Renovate keeps this digest current; run `go generate ./...` after it changes.
 #
 # renovate: datasource=git-refs depName=https://github.com/github/rest-api-description branch=main
-c9c95fe34ced05fe076001f5c55704742bc8e7f8
+d560905bbf50d79e40d6a006ce2e5834cfd86a31
